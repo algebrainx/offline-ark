@@ -10,7 +10,7 @@
 'use strict';
 
 /* <generated> */
-const VERSION = 'eaba39125b';
+const VERSION = 'a65cb05c11';
 const ASSETS = [
 "css/style.css",
 "data/ablaufplan.js",
@@ -58,6 +58,7 @@ const ASSETS = [
 "data/i18n/tool-taschenrechner.js",
 "data/i18n/tool-tierspuren.js",
 "data/i18n/tool-wasserbedarf.js",
+"data/i18n/tool-wegzeit.js",
 "data/i18n/tool-wolken.js",
 "data/i18n/tool-zeit.js",
 "data/karte-base.js",
@@ -83,6 +84,7 @@ const ASSETS = [
 "data/sternbilder.js",
 "data/tierspuren.js",
 "data/tools.js",
+"data/wegzeit.js",
 "data/wolken.js",
 "icons/apple-touch-icon.png",
 "icons/icon-192.png",
@@ -143,8 +145,10 @@ const ASSETS = [
 "js/tool-taschenrechner.js",
 "js/tool-tierspuren.js",
 "js/tool-wasserbedarf.js",
+"js/tool-wegzeit.js",
 "js/tool-wolken.js",
 "js/tool-zeit.js",
+"js/wegzeit-core.js",
 "knowledge/ar/erste-hilfe.html",
 "knowledge/ar/feuer-waerme.html",
 "knowledge/ar/hygiene.html",
@@ -275,6 +279,7 @@ const ASSETS = [
 "tools/taschenrechner.html",
 "tools/tierspuren.html",
 "tools/wasserbedarf.html",
+"tools/wegzeit.html",
 "tools/wolken.html",
 "tools/zeit.html"
 ];

@@ -44,14 +44,14 @@ Everything is available in all four languages: all tools, all knowledge pages, s
 ### 🆘 Emergency – one tap from the home page
 **First aid** · **Power outage** · **Water**
 
-### 🧰 37 tools
+### 🧰 38 tools
 
 | Area | Tools |
 |---|---|
 | **In an emergency** | Emergency assistant (decision tree "What happened?") · Resuscitation rhythm (100–120/min, with sound) · Power outage plan (hour 1 to week 1) |
 | **Supplies** | Water needs · Emergency supplies (based on BBK) · Purify water · Power & battery |
 | **Calculate & time** | Units · Calculator · Stopwatch, timer, countdown |
-| **Navigation** | Compass · Sun & daylight · Coordinates & GPS (UTM) · **Offline map** (whole world as a coarse base map with country and city names in four languages; detailed points for Baden-Württemberg: hospitals, pharmacies, defibrillators, fire stations, water points; your own points; more regions via `scripts/fetch-pois.js`) |
+| **Navigation** | Compass · Sun & daylight · Coordinates & GPS (UTM) · **Walking time & pace counting** (DIN 33466 hiking time, map scale converter, double-step calibration) · **Offline map** (whole world as a coarse base map with country and city names in four languages; detailed points for Baden-Württemberg: hospitals, pharmacies, defibrillators, fire stations, water points; your own points; more regions via `scripts/fetch-pois.js`) |
 | **Signals & radio** | Morse code · SOS light · Radio cheat sheet (PMR446, Freenet, CB, Meshtastic) |
 | **Communicate** | Printable notices · QR code generator (offline) · Chat on the local network (mini server) · Print pack |
 | **Nature & identification** | Plants & mushrooms with dangerous look-alikes (photos) · Clouds & weather · Constellations · Animal tracks |
@@ -137,7 +137,7 @@ The file contains all pages (home, tools, knowledge and library in all languages
 ```
 offline-ark/
 ├── index.html          Home page
-├── tools/*.html        the 37 tools
+├── tools/*.html        the 38 tools
 ├── knowledge/*.html    knowledge pages, German (generated from content/*.md)
 ├── knowledge/{en,es,ar}/  the same pages in the other languages
 ├── css/style.css       entire design (light, dark, night, print, right-to-left)

@@ -1,0 +1,101 @@
+/* Wörterbuch: tools/wegzeit.html */
+OA.i18n.add({
+  "Quellen": { en: "Sources", es: "Fuentes", ar: "المصادر" },
+  "Lizenz": { en: "License", es: "Licencia", ar: "الترخيص" },
+  "Wie lange dauert der Weg? Wie weit ist es auf der Karte und im Schritt?": {
+    en: "How long does the route take? How far is it on the map and in paces?", es: "¿Cuánto dura el camino? ¿Qué distancia es en el mapa y en pasos?", ar: "كم يستغرق الطريق؟ وما المسافة على الخريطة وبالخطوات؟" },
+  "Marschzeit": { en: "Walking time", es: "Tiempo de marcha", ar: "زمن المشي" },
+  "Strecke (km)": { en: "Distance (km)", es: "Distancia (km)", ar: "المسافة (كم)" },
+  "Aufstieg (Höhenmeter)": { en: "Ascent (metres of height)", es: "Subida (metros de desnivel)", ar: "الصعود (أمتار الارتفاع)" },
+  "Abstieg (Höhenmeter)": { en: "Descent (metres of height)", es: "Bajada (metros de desnivel)", ar: "النزول (أمتار الارتفاع)" },
+  "Tempo": { en: "Pace", es: "Ritmo", ar: "السرعة" },
+  "Normales Tempo": { en: "Normal pace", es: "Ritmo normal", ar: "سرعة عادية" },
+  "Langsam": { en: "Slow", es: "Lento", ar: "بطيئة" },
+  "Schweres Gepäck oder Kinder": { en: "Heavy pack or children", es: "Mochila pesada o niños", ar: "حمولة ثقيلة أو أطفال" },
+  "Pausen": { en: "Breaks", es: "Descansos", ar: "الاستراحات" },
+  "Keine": { en: "None", es: "Ninguno", ar: "بدون" },
+  "10 Min. pro Stunde": { en: "10 min per hour", es: "10 min por hora", ar: "10 دقائق كل ساعة" },
+  "Startzeit": { en: "Start time", es: "Hora de salida", ar: "وقت الانطلاق" },
+  "Normal entspricht der Gehzeit nach DIN 33466 (4 km/h). Langsam entspricht etwa 3 km/h, mit schwerem Gepäck oder Kindern etwa 2,5 km/h.": {
+    en: "Normal matches the walking time under DIN 33466 (4 km/h). Slow is about 3 km/h, with a heavy pack or children about 2.5 km/h.",
+    es: "Normal equivale al tiempo de marcha según DIN 33466 (4 km/h). Lento son unos 3 km/h; con mochila pesada o niños, unos 2,5 km/h.",
+    ar: "السرعة العادية تعادل زمن المشي وفق المعيار DIN 33466 (4 كم/س). البطيئة نحو 3 كم/س، ومع حمولة ثقيلة أو أطفال نحو 2.5 كم/س." },
+  "Langer Weg": { en: "Long route", es: "Ruta larga", ar: "طريق طويل" },
+  "Mehr als 8 Stunden Gesamtzeit: Plane Pausen, Wasser, Verpflegung und eine feste Umkehrzeit ein. Teile die Strecke, wenn möglich.": {
+    en: "More than 8 hours in total: plan breaks, water, food and a fixed turn-back time. Split the route if you can.",
+    es: "Más de 8 horas en total: planifica descansos, agua, comida y una hora fija de regreso. Divide el recorrido si es posible.",
+    ar: "أكثر من 8 ساعات في المجموع: خطّط للاستراحات والماء والطعام ووقت ثابت للعودة. قسّم المسار إن أمكن." },
+  "Auf die Dunkelheit achten": { en: "Watch out for darkness", es: "Ojo con la oscuridad", ar: "انتبه إلى حلول الظلام" },
+  "Du kommst spät an. Prüfe den Sonnenuntergang im Werkzeug <a href=\"sonne.html\">Sonne &amp; Tageslicht</a> und plane Reserve ein.": {
+    en: "You will arrive late. Check the sunset in the <a href=\"sonne.html\">Sun &amp; daylight</a> tool and allow a reserve.",
+    es: "Llegarás tarde. Consulta la puesta de sol en la herramienta <a href=\"sonne.html\">Sol y luz del día</a> y deja un margen.",
+    ar: "ستصل متأخرًا. تحقّق من وقت الغروب في أداة <a href=\"sonne.html\">الشمس وضوء النهار</a> واترك وقتًا احتياطيًا." },
+  "Richtwert, keine genaue Messung": { en: "Estimate, not an exact measurement", es: "Valor orientativo, no una medición exacta", ar: "قيمة تقريبية وليست قياسًا دقيقًا" },
+  "Gib eine Strecke oder Höhenmeter ein.": { en: "Enter a distance or metres of height.", es: "Introduce una distancia o metros de desnivel.", ar: "أدخل مسافة أو أمتار ارتفاع." },
+  "Gesamtzeit, Richtwert": { en: "Total time, estimate", es: "Tiempo total, orientativo", ar: "الزمن الإجمالي، تقريبي" },
+  "Ankunft um {0}": { en: "Arrival at {0}", es: "Llegada a las {0}", ar: "الوصول عند {0}" },
+  "Ankunft um {0} (am Folgetag)": { en: "Arrival at {0} (next day)", es: "Llegada a las {0} (al día siguiente)", ar: "الوصول عند {0} (في اليوم التالي)" },
+  "Ankunft um {0} (+{1} Tage)": { en: "Arrival at {0} (+{1} days)", es: "Llegada a las {0} (+{1} días)", ar: "الوصول عند {0} (+{1} أيام)" },
+  "{0} h {1} min": { en: "{0} h {1} min", es: "{0} h {1} min", ar: "{0} س {1} د" },
+  "Waagerechte Zeit": { en: "Horizontal time", es: "Tiempo horizontal", ar: "الزمن الأفقي" },
+  "Höhenzeit": { en: "Height time", es: "Tiempo de desnivel", ar: "زمن الارتفاع" },
+  "Gehzeit nach DIN 33466": { en: "Walking time (DIN 33466)", es: "Tiempo de marcha (DIN 33466)", ar: "زمن المشي (DIN 33466)" },
+  "Gehzeit mit Tempo": { en: "Walking time at your pace", es: "Tiempo de marcha a tu ritmo", ar: "زمن المشي بسرعتك" },
+  "Durchschnitt (km/h)": { en: "Average (km/h)", es: "Media (km/h)", ar: "المتوسط (كم/س)" },
+  "Kartenmaßstab": { en: "Map scale", es: "Escala del mapa", ar: "مقياس الخريطة" },
+  "Maßstab": { en: "Scale", es: "Escala", ar: "المقياس" },
+  "Eigener Maßstab": { en: "Custom scale", es: "Escala personalizada", ar: "مقياس مخصص" },
+  "Eigene Maßstabszahl (1 : …)": { en: "Custom scale number (1 : …)", es: "Número de escala propio (1 : …)", ar: "رقم المقياس المخصص (1 : …)" },
+  "Karte → Gelände: Strecke auf der Karte (cm)": { en: "Map → ground: distance on the map (cm)", es: "Mapa → terreno: distancia en el mapa (cm)", ar: "الخريطة ← الأرض: المسافة على الخريطة (سم)" },
+  "Gelände → Karte: Strecke im Gelände (m)": { en: "Ground → map: distance on the ground (m)", es: "Terreno → mapa: distancia en el terreno (m)", ar: "الأرض ← الخريطة: المسافة على الأرض (م)" },
+  "Im Gelände (m)": { en: "On the ground (m)", es: "En el terreno (m)", ar: "على الأرض (م)" },
+  "Im Gelände (km)": { en: "On the ground (km)", es: "En el terreno (km)", ar: "على الأرض (كم)" },
+  "Auf der Karte (cm)": { en: "On the map (cm)", es: "En el mapa (cm)", ar: "على الخريطة (سم)" },
+  "Tipp: Auf 1 : 25 000 sind 1 cm gleich 250 m und 4 cm gleich 1 km.": {
+    en: "Tip: at 1 : 25 000, 1 cm equals 250 m and 4 cm equals 1 km.", es: "Consejo: a 1 : 25 000, 1 cm equivale a 250 m y 4 cm equivalen a 1 km.", ar: "نصيحة: عند مقياس 1 : 25 000 يساوي 1 سم نحو 250 م، و4 سم تساوي 1 كم." },
+  "Schrittmaß (Doppelschritte)": { en: "Pace counting (double steps)", es: "Medida en pasos (pasos dobles)", ar: "قياس الخطوات (الخطوات المزدوجة)" },
+  "Doppelschritte pro 100 m": { en: "Double steps per 100 m", es: "Pasos dobles por 100 m", ar: "الخطوات المزدوجة لكل 100 م" },
+  "Weniger Doppelschritte": { en: "Fewer double steps", es: "Menos pasos dobles", ar: "خطوات مزدوجة أقل" },
+  "Doppelschritte pro 100 Meter": { en: "Double steps per 100 metres", es: "Pasos dobles por 100 metros", ar: "الخطوات المزدوجة لكل 100 متر" },
+  "Mehr Doppelschritte": { en: "More double steps", es: "Más pasos dobles", ar: "خطوات مزدوجة أكثر" },
+  "Gezählte Doppelschritte": { en: "Counted double steps", es: "Pasos dobles contados", ar: "الخطوات المزدوجة المعدودة" },
+  "Gewünschte Strecke (m)": { en: "Wanted distance (m)", es: "Distancia deseada (m)", ar: "المسافة المطلوبة (م)" },
+  "Zurückgelegt (m)": { en: "Covered (m)", es: "Recorrido (m)", ar: "المسافة المقطوعة (م)" },
+  "Zu gehen (Doppelschritte)": { en: "To walk (double steps)", es: "Por recorrer (pasos dobles)", ar: "المطلوب مشيه (خطوات مزدوجة)" },
+  "So kalibrierst du: Gehe eine abgemessene Strecke von 100 m in deinem normalen Tempo und zähle nur jeden zweiten Schritt (zum Beispiel nur den linken Fuß). Das ist dein Wert. Bergauf, im Gelände und mit Gepäck steigt er: Kalibriere dort neu. Der Wert wird auf diesem Gerät gespeichert.": {
+    en: "How to calibrate: walk a measured 100 m at your normal pace and count only every second step (for example only the left foot). That is your value. It rises uphill, off-trail and with a pack: calibrate again there. The value is saved on this device.",
+    es: "Cómo calibrar: recorre 100 m medidos a tu ritmo normal y cuenta solo un paso de cada dos (por ejemplo, solo el pie izquierdo). Ese es tu valor. Sube en cuesta, fuera de sendero y con mochila: calibra de nuevo en esas condiciones. El valor se guarda en este dispositivo.",
+    ar: "طريقة المعايرة: امشِ مسافة مقيسة طولها 100 م بسرعتك العادية وعُدّ كل خطوة ثانية فقط (مثلًا القدم اليسرى فقط). هذه هي قيمتك. ترتفع القيمة في الصعود وفي الأرض الوعرة ومع الحمولة، فعاير من جديد هناك. تُحفظ القيمة على هذا الجهاز." },
+  "So wird gerechnet (Näherung)": { en: "How it is calculated (approximation)", es: "Cómo se calcula (aproximación)", ar: "طريقة الحساب (تقريبية)" },
+  "Nach DIN 33466 legt ein Wanderer pro Stunde 4 km waagerecht zurück, oder 300 Höhenmeter im Aufstieg, oder 500 Höhenmeter im Abstieg.": {
+    en: "Under DIN 33466 a hiker covers 4 km horizontally per hour, or 300 metres of height uphill, or 500 metres of height downhill.",
+    es: "Según DIN 33466, un excursionista recorre por hora 4 km en horizontal, o 300 metros de desnivel de subida, o 500 metros de desnivel de bajada.",
+    ar: "وفق DIN 33466 يقطع المتنزّه في الساعة 4 كم أفقيًا، أو 300 م ارتفاعًا في الصعود، أو 500 م ارتفاعًا في النزول." },
+  "Aus Strecke und Höhenmetern ergeben sich zwei Zeiten: waagerecht und senkrecht. Die kleinere wird halbiert und zur größeren addiert.": {
+    en: "Distance and height give two times: horizontal and vertical. The smaller one is halved and added to the larger one.",
+    es: "La distancia y el desnivel dan dos tiempos: horizontal y vertical. El menor se divide por dos y se suma al mayor.",
+    ar: "تعطي المسافة والارتفاع زمنين: أفقيًا وعموديًا. يُنصَّف الأصغر ويُضاف إلى الأكبر." },
+  "Beispiel: 12 km, 600 m hinauf und 600 m hinunter. Waagerecht 3,0 Stunden, senkrecht 2,0 + 1,2 = 3,2 Stunden, zusammen 3,2 + 1,5 = 4,7 Stunden (4 Stunden 42 Minuten).": {
+    en: "Example: 12 km, 600 m up and 600 m down. Horizontal 3.0 hours, vertical 2.0 + 1.2 = 3.2 hours, together 3.2 + 1.5 = 4.7 hours (4 hours 42 minutes).",
+    es: "Ejemplo: 12 km, 600 m de subida y 600 m de bajada. Horizontal 3,0 horas, vertical 2,0 + 1,2 = 3,2 horas, en total 3,2 + 1,5 = 4,7 horas (4 horas 42 minutos).",
+    ar: "مثال: 12 كم، صعود 600 م ونزول 600 م. الزمن الأفقي 3.0 ساعات، والعمودي 2.0 + 1.2 = 3.2 ساعات، فالمجموع 3.2 + 1.5 = 4.7 ساعات (4 ساعات و42 دقيقة)." },
+  "Ein langsameres Tempo teilt diese Zeit durch einen Faktor (langsam 0,75, schweres Gepäck oder Kinder 0,625). Pausen kommen obendrauf.": {
+    en: "A slower pace divides this time by a factor (slow 0.75, heavy pack or children 0.625). Breaks are added on top.",
+    es: "Un ritmo más lento divide este tiempo por un factor (lento 0,75, mochila pesada o niños 0,625). Los descansos se suman aparte.",
+    ar: "تُقسَم هذه المدة على معامل عند السرعة الأبطأ (بطيئة 0.75، حمولة ثقيلة أو أطفال 0.625). وتُضاف الاستراحات فوق ذلك." },
+  "Wetter, Untergrund, Fitness und Gruppe verändern die Zeit stark. Alle Werte sind Richtwerte.": {
+    en: "Weather, ground, fitness and group change the time a lot. All values are estimates.",
+    es: "El tiempo, el terreno, la forma física y el grupo cambian mucho la duración. Todos los valores son orientativos.",
+    ar: "يغيّر الطقس وطبيعة الأرض واللياقة والمجموعة الزمن كثيرًا. كل القيم تقريبية." },
+  "Tour planen": { en: "Plan your trip", es: "Planifica la excursión", ar: "خطّط لرحلتك" },
+  "Sage jemandem, wohin du gehst und wann du zurück sein willst.": {
+    en: "Tell someone where you are going and when you expect to be back.", es: "Dile a alguien adónde vas y cuándo piensas volver.", ar: "أخبر شخصًا إلى أين تذهب ومتى تنوي العودة." },
+  "Plane die Rückkehr vor Einbruch der Dunkelheit und lege eine feste Umkehrzeit fest.": {
+    en: "Plan to be back before dark and set a fixed turn-back time.", es: "Planifica volver antes de que anochezca y fija una hora de regreso.", ar: "خطّط للعودة قبل حلول الظلام وحدّد وقتًا ثابتًا للرجوع." },
+  "Im Notfall gilt die Notrufnummer 112.": { en: "In an emergency, call 112.", es: "En una emergencia, llama al 112.", ar: "في حالة الطوارئ اتصل بالرقم 112." },
+  "Links öffnen sich nur mit Internet. Alle Aussagen sind eigene, zusammengefasste Texte nach den genannten Quellen.": {
+    en: "Links only open with internet. All statements are our own summaries based on the sources named.", es: "Los enlaces solo se abren con internet. Todas las afirmaciones son resúmenes propios basados en las fuentes citadas.", ar: "لا تُفتح الروابط إلا مع الإنترنت. جميع العبارات ملخصات خاصة بنا مبنية على المصادر المذكورة." },
+  "Bemessungsgrundlage der DIN 33466: 4 km, 300 m Aufstieg und 500 m Abstieg je Stunde": {
+    en: "Basis of DIN 33466: 4 km, 300 m ascent and 500 m descent per hour", es: "Base de DIN 33466: 4 km, 300 m de subida y 500 m de bajada por hora", ar: "أساس DIN 33466: 4 كم و300 م صعودًا و500 م نزولًا في الساعة" },
+  "CC BY-SA 4.0": { en: "CC BY-SA 4.0", es: "CC BY-SA 4.0", ar: "CC BY-SA 4.0" }
+});

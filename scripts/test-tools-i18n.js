@@ -1,4 +1,4 @@
-/* Wörterbuch-Test für garten, einkochen, brennholz: node scripts/test-tools-i18n.js
+/* Wörterbuch-Test für garten, einkochen, brennholz, wegzeit: node scripts/test-tools-i18n.js
  * Prüft: en/es/ar vorhanden, gleiche Platzhalter und Tags, keine deutschen Reste in en/es,
  * und dass alle Texte aus den Datendateien übersetzt sind. */
 'use strict';
@@ -17,7 +17,7 @@ function tags(s) { return (s.match(/<\/?[a-z]+[^>]*>/g) || []).map(function (t) 
 var DE_WORDS = /\b(und|oder|der|die|das|nicht|mit|für|ist|wird|bei|nach|ein|eine|im|zu|von)\b/;
 
 var dicts = {};
-['garten', 'einkochen', 'brennholz', 'knoten'].forEach(function (id) {
+['garten', 'einkochen', 'brennholz', 'knoten', 'wegzeit'].forEach(function (id) {
   var d = dicts[id] = load(id), n = 0;
   Object.keys(d).forEach(function (k) {
     LANGS.forEach(function (l) {
@@ -49,6 +49,9 @@ var B = require(path.join(root, 'data', 'brennholz.js'));
 (B.species || []).forEach(function (s) { need('brennholz', s.name); });
 (B.insulation || B.insulations || []).forEach(function (s) { if (s.name) need('brennholz', s.name); });
 (B.stoves || []).forEach(function (s) { if (s.name) need('brennholz', s.name); });
+var W = require(path.join(root, 'data', 'wegzeit.js'));
+(W.sources || []).forEach(function (s) { need('wegzeit', s.license); need('wegzeit', s.note); });
+(W.paces || []).forEach(function (s) { need('wegzeit', s.name); });
 console.log('Daten-Texte übersetzt: OK');
 
 // Knoten: Seite (HTML), Oberfläche (OA.t-Literale) und alle Daten-Texte müssen im Wörterbuch stehen (Kern-Wörterbuch zählt mit)

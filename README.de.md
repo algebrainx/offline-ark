@@ -42,14 +42,14 @@ Alles gibt es in allen vier Sprachen: alle Werkzeuge, alle Wissensseiten, Suche,
 ### 🆘 Notfall – ein Klick von der Startseite
 **Erste Hilfe** · **Stromausfall** · **Wasser**
 
-### 🧰 37 Werkzeuge
+### 🧰 38 Werkzeuge
 
 | Bereich | Werkzeuge |
 |---|---|
 | **Im Ernstfall** | Notfall-Assistent (Entscheidungsbaum „Was ist passiert?“) · Wiederbelebungs-Takt (100–120/min, mit Ton) · Stromausfall-Plan (Stunde 1 bis Woche 1) |
 | **Versorgung** | Wasserbedarf · Notvorrat (nach BBK) · Wasser entkeimen · Strom & Akku |
 | **Rechnen & Zeit** | Einheiten · Taschenrechner · Stoppuhr, Timer, Countdown |
-| **Orientierung** | Kompass · Sonne & Tageslicht · Koordinaten & GPS (UTM) · **Offline-Karte** (ganze Welt als grobe Grundkarte mit Länder- und Städtenamen in vier Sprachen; Detailpunkte für Baden-Württemberg: Krankenhäuser, Apotheken, Defibrillatoren, Feuerwehr, Wasserstellen; eigene Punkte; weitere Regionen per `scripts/fetch-pois.js`) |
+| **Orientierung** | Kompass · Sonne & Tageslicht · Koordinaten & GPS (UTM) · **Marschzeit & Schrittmaß** (Gehzeit nach DIN 33466, Kartenmaßstab, Doppelschritte) · **Offline-Karte** (ganze Welt als grobe Grundkarte mit Länder- und Städtenamen in vier Sprachen; Detailpunkte für Baden-Württemberg: Krankenhäuser, Apotheken, Defibrillatoren, Feuerwehr, Wasserstellen; eigene Punkte; weitere Regionen per `scripts/fetch-pois.js`) |
 | **Signal & Funk** | Morse-Code · SOS-Licht · Funk-Spickzettel (PMR446, Freenet, CB, Meshtastic) |
 | **Mitteilen** | Aushänge zum Ausdrucken · QR-Code-Generator (offline) · Chat im lokalen Netz (Mini-Server) · Ausdruck-Paket |
 | **Natur & Bestimmen** | Pflanzen & Pilze mit gefährlichen Doppelgängern (Fotos) · Wolken & Wetter · Sternbilder · Tierspuren |
@@ -135,7 +135,7 @@ Die Datei enthält alle Seiten (Start, Werkzeuge, Wissen und Bibliothek in allen
 ```
 offline-ark/
 ├── index.html          Startseite
-├── tools/*.html        die 37 Werkzeuge
+├── tools/*.html        die 38 Werkzeuge
 ├── knowledge/*.html    Wissensseiten Deutsch (erzeugt aus content/*.md)
 ├── knowledge/{en,es,ar}/  dieselben Seiten in den anderen Sprachen
 ├── css/style.css       gesamtes Design (hell, dunkel, nacht, Druck, rechts-nach-links)

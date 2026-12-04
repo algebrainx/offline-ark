@@ -336,6 +336,13 @@ OA.i18n.add({
   "holz brennholz ofen kamin heizen raummeter ster heizbedarf": {
     en: "wood firewood stove fireplace heating cubic metre heating demand", es: "leña madera estufa chimenea calefacción metro cúbico demanda", ar: "حطب خشب موقد مدفأة تدفئة متر مكعب احتياج" },
 
+  "Marschzeit & Schrittmaß": { en: "Walking time & pace counting", es: "Tiempo de marcha y medida en pasos", ar: "زمن المشي وقياس الخطوات" },
+  "Gehzeit, Maßstab, Doppelschritte": { en: "Walking time, map scale, double steps", es: "Tiempo de marcha, escala, pasos dobles", ar: "زمن المشي، المقياس، الخطوات المزدوجة" },
+  "Gehzeit nach DIN 33466, Kartenmaßstab umrechnen und Strecken in Doppelschritten messen.": {
+    en: "Walking time under DIN 33466, convert map scale and measure distances in double steps.", es: "Tiempo de marcha según DIN 33466, convertir la escala del mapa y medir distancias en pasos dobles.", ar: "زمن المشي وفق DIN 33466 وتحويل مقياس الخريطة وقياس المسافات بالخطوات المزدوجة." },
+  "marschzeit gehzeit wandern wanderung höhenmeter maßstab karte schritte doppelschritte entfernung zeit": {
+    en: "walking time hiking route height metres map scale paces double steps distance duration", es: "tiempo de marcha caminata senderismo desnivel escala mapa pasos pasos dobles distancia duración", ar: "زمن المشي مشي تنزه ارتفاع مقياس خريطة خطوات خطوات مزدوجة مسافة مدة" },
+
   "Quiz": { en: "Quiz", es: "Cuestionario", ar: "اختبار" },
   "Erste Hilfe, Morse, Funk": { en: "First aid, Morse, radio", es: "Primeros auxilios, Morse, radio", ar: "الإسعافات الأولية ومورس واللاسلكي" },
   "Wissen testen: Erste Hilfe, Morsecode, Funkalphabet, Pflanzen.": {

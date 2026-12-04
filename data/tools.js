@@ -52,6 +52,8 @@
       desc: 'Sonnenauf- und -untergang und Tageslichtdauer, offline berechnet.', kw: 'sonnenaufgang sonnenuntergang dämmerung tageslicht tageslänge' },
     { id: 'koordinaten', group: 'orientierung', icon: 'pin', title: 'Koordinaten & GPS', sub: 'Dezimal, UTM, Wegpunkte',
       desc: 'Koordinaten umrechnen, Entfernung und Richtung, GPS-Position, Wegpunkte.', kw: 'gps position utm grad wegpunkt entfernung peilung standort breitengrad längengrad' },
+    { id: 'wegzeit', group: 'orientierung', icon: 'steps', title: 'Marschzeit & Schrittmaß', sub: 'Gehzeit, Maßstab, Doppelschritte',
+      desc: 'Gehzeit nach DIN 33466, Kartenmaßstab umrechnen und Strecken in Doppelschritten messen.', kw: 'marschzeit gehzeit wandern wanderung höhenmeter maßstab karte schritte doppelschritte entfernung zeit' },
     { id: 'karte', group: 'orientierung', icon: 'map', title: 'Offline-Karte', sub: 'Wasser, Ärzte, Anlaufstellen',
       desc: 'Karte von Baden-Württemberg mit Krankenhäusern, Apotheken, Wasserstellen und eigenen Punkten.', kw: 'karte kartenansicht krankenhaus apotheke wasserstelle defibrillator feuerwehr anlaufstelle leuchtturm treffpunkt' },
 

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Marschzeit &amp; Schrittmaß – Offline-Ark</title>
+  <meta name="color-scheme" content="light dark">
+  <script src="../js/theme.js"></script>
+  <script src="../js/i18n.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    [hidden] { display: none !important; }
+    .plain { margin: 6px 0 0; padding-inline-start: 1.2em; }
+    .plain li { margin-bottom: .4em; }
+    .warnbox { margin: 0; }
+    .warnbox .callout { margin: 0 0 8px; }
+    .card h2 { margin-top: 0; }
+    .stat .num { word-break: keep-all; }
+    .sources ul { padding-inline-start: 1.2em; }
+  </style>
+</head>
+<body data-root="../" data-page="tool">
+<main class="container">
+  <header class="page-head">
+    <h1>Marschzeit &amp; Schrittmaß</h1>
+    <p class="lead">Wie lange dauert der Weg? Wie weit ist es auf der Karte und im Schritt?</p>
+  </header>
+
+  <div class="stack">
+    <section class="card">
+      <h2>Marschzeit</h2>
+      <div class="form-grid">
+        <div class="field"><label for="km">Strecke (km)</label>
+          <input type="text" class="ltr" id="km" inputmode="decimal" value="12" autocomplete="off"></div>
+        <div class="field"><label for="up">Aufstieg (Höhenmeter)</label>
+          <input type="text" class="ltr" id="up" inputmode="decimal" value="600" autocomplete="off"></div>
+        <div class="field"><label for="down">Abstieg (Höhenmeter)</label>
+          <input type="text" class="ltr" id="down" inputmode="decimal" value="600" autocomplete="off"></div>
+        <div class="field"><label for="pace">Tempo</label><select id="pace"></select></div>
+        <div class="field"><span class="label">Pausen</span>
+          <div class="seg" data-local id="breaks">
+            <button type="button" data-v="no" aria-pressed="true">Keine</button>
+            <button type="button" data-v="yes" aria-pressed="false">10 Min. pro Stunde</button>
+          </div></div>
+        <div class="field"><label for="start">Startzeit</label>
+          <input type="time" class="ltr" id="start" value="08:00"></div>
+      </div>
+      <div class="hint">Normal entspricht der Gehzeit nach DIN 33466 (4 km/h). Langsam entspricht etwa 3 km/h, mit schwerem Gepäck oder Kindern etwa 2,5 km/h.</div>
+    </section>
+
+    <div class="warnbox" aria-live="polite">
+      <div class="callout warn" id="warnLong" hidden>
+        <strong>Langer Weg</strong>
+        Mehr als 8 Stunden Gesamtzeit: Plane Pausen, Wasser, Verpflegung und eine feste Umkehrzeit ein. Teile die Strecke, wenn möglich.
+      </div>
+      <div class="callout info" id="warnLate" hidden>
+        <strong>Auf die Dunkelheit achten</strong>
+        <span data-t>Du kommst spät an. Prüfe den Sonnenuntergang im Werkzeug <a href="sonne.html">Sonne &amp; Tageslicht</a> und plane Reserve ein.</span>
+      </div>
+    </div>
+
+    <section class="card result" aria-live="polite">
+      <div><span class="num ltr" id="total">–</span></div>
+      <div class="cap" id="totalCap">Richtwert, keine genaue Messung</div>
+    </section>
+
+    <section class="card">
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="card">
+      <h2>Kartenmaßstab</h2>
+      <div class="form-grid">
+        <div class="field"><label for="scale">Maßstab</label>
+          <select id="scale">
+            <option value="10000">&#8294;1 : 10 000&#8297;</option>
+            <option value="25000" selected>&#8294;1 : 25 000&#8297;</option>
+            <option value="50000">&#8294;1 : 50 000&#8297;</option>
+            <option value="100000">&#8294;1 : 100 000&#8297;</option>
+            <option value="custom">Eigener Maßstab</option>
+          </select></div>
+        <div class="field" id="boxCustom" hidden><label for="denom">Eigene Maßstabszahl (1 : …)</label>
+          <input type="text" class="ltr" id="denom" inputmode="numeric" value="25000" autocomplete="off"></div>
+        <div class="field"><label for="cm">Karte → Gelände: Strecke auf der Karte (cm)</label>
+          <input type="text" class="ltr" id="cm" inputmode="decimal" value="4" autocomplete="off"></div>
+        <div class="field"><label for="meters">Gelände → Karte: Strecke im Gelände (m)</label>
+          <input type="text" class="ltr" id="meters" inputmode="decimal" value="1000" autocomplete="off"></div>
+      </div>
+      <div class="stats" id="scaleStats"></div>
+      <div class="hint">Tipp: Auf 1 : 25 000 sind 1 cm gleich 250 m und 4 cm gleich 1 km.</div>
+    </section>
+
+    <section class="card">
+      <h2>Schrittmaß (Doppelschritte)</h2>
+      <div class="form-grid">
+        <div class="field"><span class="label">Doppelschritte pro 100 m</span>
+          <div class="stepper" data-min="30" data-max="150" data-step="1"><button type="button" aria-label="Weniger Doppelschritte">−</button><input type="number" id="per100" inputmode="numeric" value="65" aria-label="Doppelschritte pro 100 Meter"><button type="button" aria-label="Mehr Doppelschritte">+</button></div></div>
+        <div class="field"><label for="steps">Gezählte Doppelschritte</label>
+          <input type="text" class="ltr" id="steps" inputmode="numeric" value="130" autocomplete="off"></div>
+        <div class="field"><label for="dist">Gewünschte Strecke (m)</label>
+          <input type="text" class="ltr" id="dist" inputmode="decimal" value="250" autocomplete="off"></div>
+      </div>
+      <div class="stats" id="paceStats"></div>
+      <div class="hint">So kalibrierst du: Gehe eine abgemessene Strecke von 100 m in deinem normalen Tempo und zähle nur jeden zweiten Schritt (zum Beispiel nur den linken Fuß). Das ist dein Wert. Bergauf, im Gelände und mit Gepäck steigt er: Kalibriere dort neu. Der Wert wird auf diesem Gerät gespeichert.</div>
+    </section>
+
+    <div class="callout info">
+      <strong>So wird gerechnet (Näherung)</strong>
+      <ul class="plain">
+        <li>Nach DIN 33466 legt ein Wanderer pro Stunde 4 km waagerecht zurück, oder 300 Höhenmeter im Aufstieg, oder 500 Höhenmeter im Abstieg.</li>
+        <li>Aus Strecke und Höhenmetern ergeben sich zwei Zeiten: waagerecht und senkrecht. Die kleinere wird halbiert und zur größeren addiert.</li>
+        <li>Beispiel: 12 km, 600 m hinauf und 600 m hinunter. Waagerecht 3,0 Stunden, senkrecht 2,0 + 1,2 = 3,2 Stunden, zusammen 3,2 + 1,5 = 4,7 Stunden (4 Stunden 42 Minuten).</li>
+        <li>Ein langsameres Tempo teilt diese Zeit durch einen Faktor (langsam 0,75, schweres Gepäck oder Kinder 0,625). Pausen kommen obendrauf.</li>
+        <li>Wetter, Untergrund, Fitness und Gruppe verändern die Zeit stark. Alle Werte sind Richtwerte.</li>
+      </ul>
+    </div>
+
+    <div class="callout warn">
+      <strong>Tour planen</strong>
+      <ul class="plain">
+        <li>Sage jemandem, wohin du gehst und wann du zurück sein willst.</li>
+        <li>Plane die Rückkehr vor Einbruch der Dunkelheit und lege eine feste Umkehrzeit fest.</li>
+        <li>Im Notfall gilt die Notrufnummer 112.</li>
+      </ul>
+    </div>
+
+    <section class="sources">
+      <h2>Quellen</h2>
+      <ul id="sources"></ul>
+      <p class="small muted">Links öffnen sich nur mit Internet. Alle Aussagen sind eigene, zusammengefasste Texte nach den genannten Quellen.</p>
+    </section>
+  </div>
+</main>
+<script src="../js/icons.js"></script>
+<script src="../js/common.js"></script>
+<script src="../data/wegzeit.js"></script>
+<script src="../js/wegzeit-core.js"></script>
+<script src="../js/tool-wegzeit.js"></script>
+</body>
+</html>
