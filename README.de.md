@@ -113,6 +113,10 @@ Offline-Ark läuft **ohne Installation** per Doppelklick (`file://`). Wer es zus
 - Beim ersten Öffnen werden alle Seiten, Skripte und Daten (ca. 5 MB) gespeichert; danach kommt alles aus dem Speicher. **Updates** gelten ab dem **nächsten Start** der App (kein Neuladen mitten in der Benutzung). Die **PDFs** der Bibliothek werden nur auf Knopfdruck zusätzlich gespeichert (Bibliothek → **PDFs auch offline speichern**), weil sie viel Platz brauchen.
 - Technik: `manifest.webmanifest`, `sw.js` (Dateiliste und Version erzeugt `scripts/build-pwa.js`, läuft bei jedem `node scripts/build.js`), `js/pwa.js` (meldet den Service Worker nur bei `http(s)` an), Symbole in `icons/` (neu erzeugen mit `node scripts/make-icons.js`, braucht Edge oder Chrome).
 
+## Auf einem Gerät mit Akku oder Solar betreiben
+
+Du willst Offline-Ark als Box, die allen Handys in der Nähe über ein eigenes WLAN dient, mit Akku-Überwachung und sicherem Herunterfahren? Siehe das Begleitprojekt [offline-ark-device-survival](https://github.com/algebrainx/offline-ark-device-survival).
+
 ## Alles in einer Datei
 
 Für Weitergabe per **Messenger, Bluetooth, E-Mail oder USB-Stick** gibt es einen Export als **eine einzige HTML-Datei**, ohne Ordner und ohne Server:
